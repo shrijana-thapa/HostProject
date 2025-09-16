@@ -1,0 +1,14 @@
+{
+  "events": [
+    { "id": 1, "title": "Angular Workshop", "category": "Tech", "date": "2025-09-20", "time": "10:00", "location": "Online", "totalTickets": 100, "price": 50 },
+    { "id": 2, "title": "React Summit", "category": "Tech", "date": "2025-09-25", "time": "14:00", "location": "New York", "totalTickets": 200, "price": 150 }
+  ],
+  "locations": [
+    { "id": 1, "name": "Online" },
+    { "id": 2, "name": "New York" }
+  ],
+  "users": [
+    { "id": 1, "name": "Alice" },
+    { "id": 2, "name": "Bob" }
+  ]
+}
